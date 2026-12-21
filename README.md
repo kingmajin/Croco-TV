@@ -47,10 +47,7 @@ Croco TV is an Android TV app for browsing and watching live TV channels from an
 
 ### Build and run
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/croco-tv.git
-   ```
+1. Clone the repository.
 2. Open the project in Android Studio and let Gradle sync.
 3. Select your Android TV device or emulator.
 4. Click **Run**.
@@ -73,7 +70,7 @@ Navigate with the D-pad on your TV remote.
 
 ## Channel source
 
-Channel data comes from a third-party IPTV API: `<API name and link>`.
+Channel data comes from a third-party IPTV API: `https://github.com/iptv-org/iptv`.
 
 Streams are provided by third parties, so some may be offline, region-restricted or changed without notice.
 
