@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CrocoTV" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6F8FB</item>
+        <item name="android:navigationBarColor">#F6F8FB</item>
+        <item name="android:windowBackground">#F6F8FB</item>
+        <item name="android:colorAccent">#147DFA</item>
+    </style>
+</resources>
